@@ -10,7 +10,7 @@ These assets are not covered by the GPL-3.0-or-later license that applies to the
 
 AWS permits customers and partners to use its architecture icons and related resources to create architecture diagrams. For further information, including the applicable usage guidance and access to the official icon collection, consult:
 
-  - [AWS Architecture Icons – Official resource and usage guidance](https://aws.amazon.com/architecture/icons/)
+- [AWS Architecture Icons – Official resource and usage guidance](https://aws.amazon.com/architecture/icons/)
 
 ## Usage and redistribution
 
